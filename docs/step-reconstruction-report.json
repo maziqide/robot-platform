@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fairino:FR3",
+    "bodies": 22,
+    "vertices": 762483,
+    "maxErrorMeters": 3.273622150858895e-8,
+    "sourcePose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "fairino:FR5",
+    "bodies": 37,
+    "vertices": 657480,
+    "maxErrorMeters": 4.254430391290281e-8,
+    "sourcePose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "fairino:FR10",
+    "bodies": 35,
+    "vertices": 956778,
+    "maxErrorMeters": 7.168300867432596e-8,
+    "sourcePose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "fairino:FR16",
+    "bodies": 43,
+    "vertices": 601776,
+    "maxErrorMeters": 4.100041263651975e-8,
+    "sourcePose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "fairino:FR20",
+    "bodies": 56,
+    "vertices": 1703889,
+    "maxErrorMeters": 1.0275056174334885e-7,
+    "sourcePose": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "fairino:FR30",
+    "bodies": 59,
+    "vertices": 708309,
+    "maxErrorMeters": 7.245957680783651e-8,
+    "sourcePose": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

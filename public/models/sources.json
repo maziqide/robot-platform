@@ -1,0 +1,672 @@
+[
+  {
+    "id": "fairino:FR3",
+    "revision": "fairino-fr3-v6-step-7ea3dfdd7e44-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR3-V6.0 Model.STEP",
+    "stepSha256": "7ea3dfdd7e448cbdb299e832d27283dc2ea0123e0707605ac6ea06f2da216ce0",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "ba9266ba6d32391b8c68020bea2533f6070dc3be654607abe7ed1b7f25e13021",
+    "registration": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD37-FR3-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD37-FR3-V6.0-2",
+        "bodies": 6
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD37-FR3-V6.0-3",
+        "bodies": 1
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD37-FR3-V6.0-4",
+        "bodies": 1
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD37-FR3-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD37-FR3-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD37-FR3-V6.0-7",
+        "bodies": 1
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "fairino:FR5",
+    "revision": "fairino-fr5-v6-step-d7a7e07f50a2-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR5-V6.0 Model.STEP",
+    "stepSha256": "d7a7e07f50a221dfba9ca807bc2a4241518fdfe162233b7c0d404341e78687be",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "bf875243b954bba414a6fba876272e78deee8defbfa0cfc26b82f6d586bacb9e",
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD37-FR5-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD37-FR5-V6.0-2",
+        "bodies": 6
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD37-FR5-V6.0-3",
+        "bodies": 9
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD37-FR5-V6.0-4",
+        "bodies": 8
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD37-FR5-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD37-FR5-V6.0-6",
+        "bodies": 6
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD37-FR5-V6.0-7",
+        "bodies": 1
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "fairino:FR10",
+    "revision": "fairino-fr10-v6-step-2b48dbc52755-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR10-V6.0 Model.STEP",
+    "stepSha256": "2b48dbc52755bcd66f47d933341028b6753f88c79c4590ff870de701674b71f3",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "07bf55aa15b26f65ffcb6f85eed094826469e2309c9a70bfa8b6e00390e9d448",
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR10-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR10-V6.0-2",
+        "bodies": 6
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD20-FR10-V6.0-3",
+        "bodies": 9
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR10-V6.0-4",
+        "bodies": 6
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR10-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR10-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR10-V6.0-7",
+        "bodies": 1
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "fairino:FR16",
+    "revision": "fairino-fr16-v6-step-a987430582d2-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR16-V6.0 Model.STEP",
+    "stepSha256": "a987430582d2907b5c3e9742cc28fb172167b2167d301634812b0293da4de249",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "0cc434b71338c960f5b00a187e17fc09ff26358599ce16525e51c2b5c777eb98",
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR16-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR16-V6.0-2",
+        "bodies": 6
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD20-FR16-V6.0-3",
+        "bodies": 12
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR16-V6.0-4",
+        "bodies": 11
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR16-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR16-V6.0-5",
+        "bodies": 6
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR16-V6.0-7",
+        "bodies": 1
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "fairino:FR20",
+    "revision": "fairino-fr20-v6-step-4341cd15b0c8-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR20-V6.0 Model.STEP",
+    "stepSha256": "4341cd15b0c8805db05572a09519c87cfc022c031da31075ba91b0234e55e892",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "25493c7a1a640017975d6f1c03cc15ec1989c3412d464136a4722249b2ead3ae",
+    "registration": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        8,
+        9,
+        13
+      ],
+      [
+        3,
+        10,
+        14
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "FR20-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "FR20-V6.0-2 + FR20-V6.0-40¹ؽں",
+        "bodies": 7
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "FR20-V6.0-3 + FR20-V6.0-40¹ؽں + FR20-V6.0-32¹ؽں + FR20-V6.0-´󲜂ދ¿֖",
+        "bodies": 16
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "FR20-V6.0-4 + FR20-V6.0-25¹ؽں + FR20-V6.0-С±܂ދ¿֖",
+        "bodies": 9
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "FR20-V6.0-5 + FR20-V6.0-25¹ؽں",
+        "bodies": 6
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "FR20-V6.0-6 + FR20-V6.0-25¹ؽں",
+        "bodies": 6
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "FR20-V6.0-7",
+        "bodies": 11
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "fairino:FR30",
+    "revision": "fairino-fr30-v6-step-900e87e1fd30-frames1",
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "archiveFile": "FR30-V6.0 Model.STEP",
+    "stepSha256": "900e87e1fd30c4b5d23ee51a456ad2e52feff16484106d619d685260b167ad5b",
+    "kinematicSource": "https://github.com/FAIR-INNOVATION/frcobot_ros2/tree/eea6fb85abd4f3d6beb5913eaab37bf2161a220b/fairino_description",
+    "urdfSha256": "d9d53eb3cb37fdbfb64186674c8f84678887ab2cefe793ca9a3fcb62caa18b77",
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ],
+    "parts": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR30-V6.0-1",
+        "bodies": 1
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR30-V6.0-2",
+        "bodies": 7
+      },
+      {
+        "name": "uppperarm_link",
+        "sourcePart": "RD20-FR30-V6.0-3",
+        "bodies": 16
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR30-V6.0-4",
+        "bodies": 10
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR30-V6.0-5",
+        "bodies": 7
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR30-V6.0-6",
+        "bodies": 7
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR30-V6.0-7",
+        "bodies": 11
+      }
+    ],
+    "tessellation": {
+      "linearDeflectionMeters": 0.0002,
+      "angularDeflectionRadians": 0.2
+    },
+    "notes": "All source bodies retained. FR3/20: CAD X→-X,Y→Z,Z→Y; others: CAD X→X,Y→Z,Z→-Y. FR20 is exported at J1=30 degrees, other joints zero. Link-local binding is inverse reference-pose URDF transform. Extra FR20 motor covers/fasteners attach to their host link; no deformation."
+  },
+  {
+    "id": "dobot:NOVA2",
+    "revision": "nova2-simbox-1b9822d2305c-frames1",
+    "sourceUrl": "https://dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com/pro/20260627/NOVA2.stp",
+    "stepSha256": "1b9822d2305c375e18dede6e9fe06ea3d585d72e6c7377ea06ec7f2cd2116834",
+    "registration": [
+      -1,
+      1.2246467991473532e-16,
+      0,
+      0,
+      -1.2246467991473532e-16,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -2.4492935982947063e-19,
+      -0.002,
+      0.0054,
+      1
+    ],
+    "registrationEvidence": "CAD cylinder centers: J1 XY=(0,-2), J2 Z=218, J3 Z=498, J4 Z=723, J5 Y=115.5, J6 Z=843 mm. Manual: d1=223.4, a2=280, a3=225, d4=117.5, d5=120, d6=88 mm. Apply translation (0,+2,+5.4) mm then Rz(pi).",
+    "manual": "DOBOT 新款 Nova 系列硬件使用手册 V2.2 (2026-07-17), printed pages 15–16, 21, 27, 52",
+    "tessellation": {
+      "linearDeflectionMeters": 0.0003,
+      "angularDeflectionRadians": 0.3
+    },
+    "notes": "Original seven-part STEP tessellation, rigid frame registration only; no stretch. Controller joint signs / TCP orientation still require real device comparison."
+  },
+  {
+    "id": "dobot:NOVA5",
+    "revision": "nova5-simbox-66195b31ab2d-frames1",
+    "sourceUrl": "https://dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com/pro/20260627/NOVA_5.stp",
+    "stepSha256": "66195b31ab2dadd80d205d78519aa400cedda8a08f9a6878a10acee6be2ac71d",
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "registrationEvidence": "CAD joint centers J2 Z=240, J3 Z=640, J4 Z=970, J5 Y=-135, J6 Z=1090 mm match manual.",
+    "manual": "DOBOT 新款 Nova 系列硬件使用手册 V2.2 (2026-07-17), printed pages 15–16, 21, 27, 52",
+    "tessellation": {
+      "linearDeflectionMeters": 0.0003,
+      "angularDeflectionRadians": 0.3
+    },
+    "notes": "Original seven-part STEP tessellation, rigid frame registration only; no stretch. Controller joint signs / TCP orientation still require real device comparison."
+  }
+]

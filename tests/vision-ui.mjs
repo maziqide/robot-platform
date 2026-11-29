@@ -1,0 +1,48 @@
+import {chromium} from 'playwright-core';
+import {createServer} from 'vite';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const server=await createServer({server:{host:'127.0.0.1',port:5184}});await server.listen();
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
+const page=await browser.newPage({viewport:{width:1560,height:1000},acceptDownloads:true}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
+await fs.mkdir('test-results',{recursive:true});
+try{
+ await page.goto(server.resolvedUrls.local[0]);await page.waitForFunction(()=>document.querySelector('#scene')?.dataset.modelState==='ready');
+ await page.locator('#vision-open').click();assert.ok(await page.locator('#vision-panel').isVisible());
+ await page.locator('#v-demo').click();assert.equal(await page.locator('#v-samples tbody tr').count(),14);
+ await page.locator('#v-calibrate').click();await page.waitForFunction(()=>document.querySelector('#v-result').textContent.includes('离线残差通过'));
+ await page.locator('#v-detect-demo').click();await page.locator('#v-localize').click();await page.locator('#v-plan').click();
+ await page.waitForFunction(()=>document.querySelector('#v-plan-result').textContent.includes('预检通过'));
+ await page.screenshot({path:'test-results/vision-workspace.png',fullPage:true});
+ await page.locator('#v-save-points').click();assert.equal(await page.locator('#point-count').textContent(),'5');
+ const download=page.waitForEvent('download');await page.locator('#vision-export').click();await(await download).saveAs('test-results/vision-config.json');
+ const config=JSON.parse(await fs.readFile('test-results/vision-config.json','utf8'));assert.equal(config.mode,'eye-in-hand');assert.equal(config.samples.length,14);
+ await page.locator('#v-run').click();assert.ok(await page.locator('main').isVisible());
+ await page.waitForFunction(()=>document.querySelector('#run-state').textContent==='就绪',null,{timeout:30000});
+ assert.ok(await page.locator('[data-type="DO"][data-channel="0"]').evaluate(e=>e.classList.contains('on')));
+ await page.locator('#vision-open').click();await page.locator('#v-mode').selectOption('eye-to-hand');assert.ok(await page.locator('#v-run').isDisabled());await page.locator('#v-apply').click();
+ assert.equal(await page.locator('#v-samples tbody tr').count(),0);
+ await page.locator('#v-demo').click();await page.locator('#v-calibrate').click();await page.waitForFunction(()=>document.querySelector('#v-result').textContent.includes('离线残差通过'));
+ await page.locator('#v-detect-demo').click();await page.locator('#v-localize').click();await page.locator('#v-plan').click();await page.waitForFunction(()=>document.querySelector('#v-plan-result').textContent.includes('预检通过'));
+ await page.locator('#v-grasp').fill('0,0,0,180,0,0');assert.ok(await page.locator('#v-run').isDisabled());
+ await page.locator('#v-mm').fill('');await page.locator('#v-calibrate').click();await page.waitForFunction(()=>document.querySelector('#v-message').textContent.includes('不能为空'));
+ // Import tampered holdout and make sure no accepted calibration survives.
+ config.samples[13].target[0]+=50;await fs.writeFile('test-results/vision-bad.json',JSON.stringify(config));await page.locator('#v-file').setInputFiles('test-results/vision-bad.json');
+ await page.locator('#v-calibrate').click();await page.waitForFunction(()=>document.querySelector('#v-result').textContent.includes('残差未通过'));
+ await page.locator('#v-localize').click();assert.ok(await page.locator('#v-run').isDisabled());
+ await page.reload();await page.waitForFunction(()=>document.querySelector('#scene')?.dataset.modelState==='ready');await page.locator('#vision-open').click();assert.equal(await page.locator('#v-samples tbody tr').count(),14);assert.match(await page.locator('#v-result').textContent(),/尚未标定/);
+ await page.locator('#v-start-camera').click();await page.waitForFunction(()=>!document.querySelector('#v-capture-image').disabled);
+ assert.equal(await page.locator('#v-samples tbody tr').count(),0);
+ await page.locator('#v-capture-image').click();assert.match(await page.locator('#v-image-note').textContent(),/实拍/);
+ await page.locator('#vision-back').click();assert.ok(await page.locator('#v-video').evaluate(e=>e.srcObject===null));
+ await page.locator('#vision-open').click();await page.locator('#v-mode').selectOption('eye-to-hand');await page.locator('#v-apply').click();
+ await page.locator('#v-demo').click();await page.locator('#v-calibrate').click();
+ const png=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=1280;c.height=960;const x=c.getContext('2d');x.fillStyle='#101010';x.fillRect(0,0,c.width,c.height);x.fillStyle='#d04030';x.fillRect(600,450,80,20);return c.toDataURL().split(',')[1];});
+ await page.locator('#v-image-file').setInputFiles({name:'test-workpiece.png',mimeType:'image/png',buffer:Buffer.from(png,'base64')});
+ await page.locator('#v-method').selectOption('plane');await page.locator('#v-color-detect').click();
+ await page.waitForFunction(()=>document.querySelector('#v-location').textContent.includes('颜色定位'));
+ assert.equal(Number(await page.locator('#v-u').inputValue()),639.5);assert.equal(Number(await page.locator('#v-v').inputValue()),459.5);
+ await page.locator('#v-tolerance').fill('60');assert.match(await page.locator('#v-location').textContent(),/重新定位/);
+ await page.locator('#vision-panel').evaluate(e=>e.scrollTop=0);await page.screenshot({path:'test-results/vision-workspace.png',fullPage:true});
+ assert.deepEqual(errors,[]);console.log('VISION UI PASS: both modes, holdout gating, localization, preflight, point saving, simulated gripping, export/import, invalidation, persistence, fake UVC capture/cleanup, planar color localization.');
+}catch(e){console.error('errors',errors);await page.screenshot({path:'test-results/vision-failure.png',fullPage:true});throw e;}finally{await browser.close();await server.close();}

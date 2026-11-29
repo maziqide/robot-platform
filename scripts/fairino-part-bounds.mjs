@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';
+for(const n of [3,5,10,16,20,30]){const cad=JSON.parse(await fs.readFile(`research/fr${n}-step.json`,'utf8'));console.log('FR',n);for(const p of cad.root.children[0].children){const min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];for(const index of p.meshes){const a=cad.meshes[index].attributes.position.array;for(let i=0;i<a.length;i++){min[i%3]=Math.min(min[i%3],a[i]);max[i%3]=Math.max(max[i%3],a[i]);}}console.log(p.name,JSON.stringify({min:min.map(v=>+(v*1000).toFixed(2)),max:max.map(v=>+(v*1000).toFixed(2))}));}}

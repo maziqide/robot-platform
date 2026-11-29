@@ -1,0 +1,3799 @@
+{
+  "fairino:FR3": {
+    "id": "fairino:FR3",
+    "revision": "fairino-fr3-v6-step-7ea3dfdd7e44-frames1",
+    "label": "FR3 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD37-FR3-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link0.stl",
+            "sha256": "fbc2a261d957800a001704547305731fe0c838e99aea129db904a3bad070953d"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD37-FR3-V6.0-2",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link1.stl",
+            "sha256": "ff6b44e1adbc79d99bd6cb1eaca4acc70d81f057c1de53ba63b596e6017676e8"
+          }
+        ]
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD37-FR3-V6.0-3",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link2.stl",
+            "sha256": "6ddbda6b59e137670f358ebc47a796e20029d4fa23370c248b06c8b1cb864524"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD37-FR3-V6.0-4",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link3.stl",
+            "sha256": "cb91535041378398529ee22e2e9c2a3779fb970f43db85dbb97bf6df78d43e45"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD37-FR3-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link4.stl",
+            "sha256": "cfe1f1d29cf8f2b6d562a998a5215f6ed56bf2c93feca3794a6e7438445909fa"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD37-FR3-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link5.stl",
+            "sha256": "4b58489f7c407285fb31415a62b0bd8864a4ad34f7d2f5f7a591143170e8c788"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD37-FR3-V6.0-7",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr3-v6-step/link6.stl",
+            "sha256": "dc96193b0d751fcc117774a01c4e37ca92fd0c3b27d4f3fe4ee13d4672ad3f10"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "upperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.14
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "upperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -0.28,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -161.99808699528896,
+          161.99808699528896
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.24001,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.102
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.102
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.1
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.14,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -0.28,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.24,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.102,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.102,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.1,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "fairino:FR5": {
+    "id": "fairino:FR5",
+    "revision": "fairino-fr5-v6-step-d7a7e07f50a2-frames1",
+    "label": "FR5 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD37-FR5-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link0.stl",
+            "sha256": "c9e2904124222c866c72a15ef9ba2dec7b29dee63be91f09fc1d8ac18e546470"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD37-FR5-V6.0-2",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link1.stl",
+            "sha256": "a2d7e4e5249db0de75ab46d34f3f0dddff672d9ef1440ff9f7b06785696e0437"
+          }
+        ]
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD37-FR5-V6.0-3",
+        "sourceBodies": 9,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link2.stl",
+            "sha256": "2ab73223abdec46d399562d5dc961600f24ec95afa938b822a337e2f21251171"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD37-FR5-V6.0-4",
+        "sourceBodies": 8,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link3.stl",
+            "sha256": "fd176b7f187c344c5f1f57dc1fd43e93b8846d2e91b2ca63ebc2493163b3241d"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD37-FR5-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link4.stl",
+            "sha256": "b3cf203bf7b20bbdce91e48e06cc89e5cb4778ff43ae50155ae90fbfad7821f4"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD37-FR5-V6.0-6",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link5.stl",
+            "sha256": "3209880c43c1dfd1c92358c69f7c9e829873c053ca56d08fa3820f1403100600"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD37-FR5-V6.0-7",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr5-v6-step/link6.stl",
+            "sha256": "1a694ff75eecd8c667f5e1cf40ab86821302a795fd1b055232031f1d412ca0b4"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "upperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.152
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "upperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -0.425,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -161.99808699528896,
+          161.99808699528896
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.39501,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.1021
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.102
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.1
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.152,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -0.425,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.395,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.102,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.102,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.1,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "fairino:FR10": {
+    "id": "fairino:FR10",
+    "revision": "fairino-fr10-v6-step-2b48dbc52755-frames1",
+    "label": "FR10 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR10-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link0.stl",
+            "sha256": "f4307b6859c4c78201fb73eeb48ab0030755314af08167d074be97093abe716a"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR10-V6.0-2",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link1.stl",
+            "sha256": "e2b2903dd57868eaf9b5d6ee2ac62ad613365d00758332d09cb68fe049d0e057"
+          }
+        ]
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD20-FR10-V6.0-3",
+        "sourceBodies": 9,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link2.stl",
+            "sha256": "aa704fc817f2a9b6c32ce85558f46082b73910fdfdd862eaed2476041cf65bd0"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR10-V6.0-4",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link3.stl",
+            "sha256": "5f50ec53174ddc2c09db798de86b94b058afaceab119bbdcd9c479f6574c1483"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR10-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link4.stl",
+            "sha256": "45d7eccfaf0692732e9f040040a68a862be14268077e3590c6986e066a90de3d"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR10-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link5.stl",
+            "sha256": "ef5542d9d346504b6d7ea60d54ceba09237ed4443adc9f38ddf7c7a207c1d833"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR10-V6.0-7",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr10-v6-step/link6.stl",
+            "sha256": "da64f799ecbb527f7ded47b3635c1ecd3a262b95eae2270422230d051814fe9b"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "upperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.18
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "upperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -0.7,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -161.99808699528896,
+          161.99808699528896
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.586,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.159
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.114
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.106
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.18,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -0.7,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.586,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.159,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.114,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.106,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "fairino:FR16": {
+    "id": "fairino:FR16",
+    "revision": "fairino-fr16-v6-step-a987430582d2-frames1",
+    "label": "FR16 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR16-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link0.stl",
+            "sha256": "02b965a99ca96d9955244dbda06f867f903f333cb85011fe79802d06ff283d61"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR16-V6.0-2",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link1.stl",
+            "sha256": "90c663c010d1857e7c45e11dbd1d8c93f257bf8a6f896474ed6e7576b8accb51"
+          }
+        ]
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "RD20-FR16-V6.0-3",
+        "sourceBodies": 12,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link2.stl",
+            "sha256": "781f7317d60064fc04332842ef112195772d27f78917fb0d0a14a181dba45875"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR16-V6.0-4",
+        "sourceBodies": 11,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link3.stl",
+            "sha256": "1a6143ee9adfb0fb933485b6f301b005005051f8a368c98a62a59d83d374e4e8"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR16-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link4.stl",
+            "sha256": "d7a1f0db4aed2009ac4fb561676f9b23706465076d84b41cc679557fe71b8683"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR16-V6.0-5",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link5.stl",
+            "sha256": "d4fffd461b98d9642e5bb723db777ff5f7a17f6635b82b9d5472951d79b6ac43"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR16-V6.0-7",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr16-v6-step/link6.stl",
+            "sha256": "513da0637e6230968f2c7d230ebec697ca40cb3cfadc9d87567318bb0b005046"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "upperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.18
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "upperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -0.52,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -161.99808699528896,
+          161.99808699528896
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.4,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.159
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.114
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.106
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.18,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -0.52,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.4,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.159,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.114,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.106,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "fairino:FR20": {
+    "id": "fairino:FR20",
+    "revision": "fairino-fr20-v6-step-4341cd15b0c8-frames1",
+    "label": "FR20 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "FR20-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link0.stl",
+            "sha256": "b0d36ecb5da78814f625df855a6e27f36a4c26e3e4c50b5c0144dbc69916e4bc"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "FR20-V6.0-2 + FR20-V6.0-40¹ؽں",
+        "sourceBodies": 7,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link1.stl",
+            "sha256": "77c80fcee56cfcd92583975f7c1a2c3b1ffd3ce15587a8fac0026c845763b467"
+          }
+        ]
+      },
+      {
+        "name": "upperarm_link",
+        "sourcePart": "FR20-V6.0-3 + FR20-V6.0-40¹ؽں + FR20-V6.0-32¹ؽں + FR20-V6.0-´󲜂ދ¿֖",
+        "sourceBodies": 16,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link2.stl",
+            "sha256": "97c045849bca86f28bd9866f6bbb442700e9e008bd836ff85c65d2b9f40c3955"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "FR20-V6.0-4 + FR20-V6.0-25¹ؽں + FR20-V6.0-С±܂ދ¿֖",
+        "sourceBodies": 9,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link3.stl",
+            "sha256": "f38fb613e2b59bc3cb92a89bbdb4addf194667ca6048667955b6081c89c78930"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "FR20-V6.0-5 + FR20-V6.0-25¹ؽں",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link4.stl",
+            "sha256": "d5fcac641ca982b7eb60ee5a4f6048d2e3c61e7ccf082ac7a5a3f8711b728560"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "FR20-V6.0-6 + FR20-V6.0-25¹ؽں",
+        "sourceBodies": 6,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link5.stl",
+            "sha256": "0483be65554c7517ac31f57673ab2a5846c158523e7acf62301b561c07db38ce"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "FR20-V6.0-7",
+        "sourceBodies": 11,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr20-v6-step/link6.stl",
+            "sha256": "0699f46965198e5f000ea25f37061b1107350fa7c11881f3160fb449f9797313"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "upperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.215
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "upperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -1,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -159.99846429028239,
+          159.99846429028239
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.716,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.16601
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.138
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.12
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.215,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -1,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.716,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.166,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.138,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.12,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        8,
+        9,
+        13
+      ],
+      [
+        3,
+        10,
+        14
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "fairino:FR30": {
+    "id": "fairino:FR30",
+    "revision": "fairino-fr30-v6-step-900e87e1fd30-frames1",
+    "label": "FR30 · V6",
+    "kind": "step",
+    "home": [
+      0,
+      -60,
+      90,
+      -120,
+      -90,
+      0
+    ],
+    "root": "base_link",
+    "links": [
+      {
+        "name": "base_link",
+        "sourcePart": "RD20-FR30-V6.0-1",
+        "sourceBodies": 1,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link0.stl",
+            "sha256": "b23a99987550ddd8c9981499250ef0467a75a475ff2bc9169cab9be8c0b82196"
+          }
+        ]
+      },
+      {
+        "name": "shoulder_link",
+        "sourcePart": "RD20-FR30-V6.0-2",
+        "sourceBodies": 7,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link1.stl",
+            "sha256": "d00538c7a571e2697cd463275c903b2d68319ff50e691fcc2b94d34f91eb7721"
+          }
+        ]
+      },
+      {
+        "name": "uppperarm_link",
+        "sourcePart": "RD20-FR30-V6.0-3",
+        "sourceBodies": 16,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link2.stl",
+            "sha256": "218b5f462ccef791bec626a37706ed536c837699fa10089a37cffea9482db234"
+          }
+        ]
+      },
+      {
+        "name": "forearm_link",
+        "sourcePart": "RD20-FR30-V6.0-4",
+        "sourceBodies": 10,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link3.stl",
+            "sha256": "00c4b7f9f1e58ce6729b285c0eb7bac77dcc8ccd6b567d5b468ac32dad50d0f2"
+          }
+        ]
+      },
+      {
+        "name": "wrist1_link",
+        "sourcePart": "RD20-FR30-V6.0-5",
+        "sourceBodies": 7,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link4.stl",
+            "sha256": "1d80a448012f9ea9d43ca57300b17798e3abd37603fdddb56af7f5c942cf4ae2"
+          }
+        ]
+      },
+      {
+        "name": "wrist2_link",
+        "sourcePart": "RD20-FR30-V6.0-6",
+        "sourceBodies": 7,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link5.stl",
+            "sha256": "a1dd3ab0b5fa4f9446eebb78f240494caad0a44591299b541d5c0cb95fccfab1"
+          }
+        ]
+      },
+      {
+        "name": "wrist3_link",
+        "sourcePart": "RD20-FR30-V6.0-7",
+        "sourceBodies": 11,
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "color": [
+              0.83,
+              0.86,
+              0.89,
+              1
+            ],
+            "url": "./models/fairino-fr30-v6-step/link6.stl",
+            "sha256": "43c6d18411618d3700ba4348acc7355b265b67729766b3253418d0a77d4fd203"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "j1",
+        "type": "revolute",
+        "parent": "base_link",
+        "child": "shoulder_link",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j2",
+        "type": "revolute",
+        "parent": "shoulder_link",
+        "child": "uppperarm_link",
+        "xyz": [
+          0,
+          0,
+          0.215
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j3",
+        "type": "revolute",
+        "parent": "uppperarm_link",
+        "child": "forearm_link",
+        "xyz": [
+          -0.7,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -161.99808699528896,
+          161.99808699528896
+        ]
+      },
+      {
+        "name": "j4",
+        "type": "revolute",
+        "parent": "forearm_link",
+        "child": "wrist1_link",
+        "xyz": [
+          -0.536,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -264.998709825957,
+          84.99828890765764
+        ]
+      },
+      {
+        "name": "j5",
+        "type": "revolute",
+        "parent": "wrist1_link",
+        "child": "wrist2_link",
+        "xyz": [
+          0,
+          0,
+          0.16601
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      },
+      {
+        "name": "j6",
+        "type": "revolute",
+        "parent": "wrist2_link",
+        "child": "wrist3_link",
+        "xyz": [
+          0,
+          0,
+          0.138
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -174.99849936680735,
+          174.99849936680735
+        ]
+      }
+    ],
+    "tool": {
+      "link": "wrist3_link",
+      "xyz": [
+        0,
+        0,
+        0.12
+      ],
+      "rpy": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sourceUrl": "https://fairino-doc-zhs.readthedocs.io/latest/_downloads/49cdf31534d0899683fd176e86a223d1/FRCobots-V6.0%20STEP%20Models.zip",
+    "sourceNote": "官网 V6 STEP 完整装配；URDF 关节轴线与官方 DH 法兰；待实机标定",
+    "calibrated": false,
+    "dh": [
+      {
+        "a": 0,
+        "d": 0.215,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": -0.7,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": -0.536,
+        "d": 0,
+        "alpha": 0
+      },
+      {
+        "a": 0,
+        "d": 0.166,
+        "alpha": 1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.138,
+        "alpha": -1.5707963267948966
+      },
+      {
+        "a": 0,
+        "d": 0.12,
+        "alpha": 0
+      }
+    ],
+    "family": "fairino",
+    "cadRegistration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6.123233995736766e-17,
+      1,
+      0,
+      0,
+      -1,
+      6.123233995736766e-17,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cadReferenceQ": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "partMap": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "dobot:NOVA2": {
+    "id": "dobot:NOVA2",
+    "revision": "nova2-simbox-1b9822d2305c-frames1",
+    "label": "NOVA2 · 新款 SimBOX",
+    "kind": "step",
+    "home": [
+      0,
+      -25,
+      -55,
+      30,
+      45,
+      0
+    ],
+    "root": "base",
+    "links": [
+      {
+        "name": "base",
+        "sourcePart": "BASE_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/base.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "d273c58b53fb94293876b80e3ee11a3aac0cf98ea1ad12a29587cf71b5cc78e0"
+          }
+        ]
+      },
+      {
+        "name": "link1",
+        "sourcePart": "LINK1_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link1.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "b88f33b97761a3fdd74dcfee41a1d5a06a036323eb794b1b13439f2b790968d0"
+          }
+        ]
+      },
+      {
+        "name": "link2",
+        "sourcePart": "LINK2_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link2.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "171fc5bad95c0698b77424a059362a23e87d037d8dd930a76730934fa0847600"
+          }
+        ]
+      },
+      {
+        "name": "link3",
+        "sourcePart": "LINK3_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link3.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "fea175f187610e1d26284807e6bc9224a8666362c30af2af61420c87122ef199"
+          }
+        ]
+      },
+      {
+        "name": "link4",
+        "sourcePart": "LINK4_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link4.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "d6dd89a9c1875eca620a6b1469c113849bdb6f7c972e2f3f99fd3fbad2486f52"
+          }
+        ]
+      },
+      {
+        "name": "link5",
+        "sourcePart": "LINK5_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link5.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "c7dd40ac4e643bdd81ecbd6328244c2194614be3cdbeaaec432905c3bc9a9244"
+          }
+        ]
+      },
+      {
+        "name": "link6",
+        "sourcePart": "LINK6_NOVA2",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova2-simbox/link6.stl",
+            "color": [
+              0.36130663752555847,
+              0.42869117856025696,
+              0.5209961533546448
+            ],
+            "sha256": "1739170bc7b3330dc528a991026db70bf48126481812ea68a6a74fa73f511ea5"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "J1",
+        "type": "revolute",
+        "parent": "base",
+        "child": "link1",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J2",
+        "type": "revolute",
+        "parent": "link1",
+        "child": "link2",
+        "xyz": [
+          0,
+          0,
+          0.2234
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -180,
+          180
+        ]
+      },
+      {
+        "name": "J3",
+        "type": "revolute",
+        "parent": "link2",
+        "child": "link3",
+        "xyz": [
+          0,
+          0,
+          0.2800000000000001
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -156,
+          156
+        ]
+      },
+      {
+        "name": "J4",
+        "type": "revolute",
+        "parent": "link3",
+        "child": "link4",
+        "xyz": [
+          0,
+          -0.1175,
+          0.22499999999999998
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J5",
+        "type": "revolute",
+        "parent": "link4",
+        "child": "link5",
+        "xyz": [
+          0,
+          0,
+          0.12
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J6",
+        "type": "revolute",
+        "parent": "link5",
+        "child": "link6",
+        "xyz": [
+          0,
+          -0.088,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      }
+    ],
+    "tool": {
+      "link": "link6",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "rpy": [
+        -1.5707963267948966,
+        0,
+        3.141592653589793
+      ]
+    },
+    "sourceUrl": "https://dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com/pro/20260627/NOVA2.stp",
+    "sourceNote": "官方新款 STEP；V2.2 硬件手册尺寸、零位与限位；关节正方向待实机复核",
+    "calibrated": false,
+    "registration": [
+      -1,
+      1.2246467991473532e-16,
+      0,
+      0,
+      -1.2246467991473532e-16,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -2.4492935982947063e-19,
+      -0.002,
+      0.0054,
+      1
+    ],
+    "nominal": {
+      "d1": 0.2234,
+      "a2": 0.28,
+      "a3": 0.225,
+      "d4": 0.1175,
+      "d5": 0.12,
+      "d6": 0.088
+    }
+  },
+  "dobot:NOVA5": {
+    "id": "dobot:NOVA5",
+    "revision": "nova5-simbox-66195b31ab2d-frames1",
+    "label": "NOVA5 · 新款 SimBOX",
+    "kind": "step",
+    "home": [
+      0,
+      -25,
+      -55,
+      30,
+      45,
+      0
+    ],
+    "root": "base",
+    "links": [
+      {
+        "name": "base",
+        "sourcePart": "BASE-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/base.stl",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "sha256": "e4ca354220e45f6c4623c23cf806382234039ab3eb9c2851eea180bc0926300a"
+          }
+        ]
+      },
+      {
+        "name": "link1",
+        "sourcePart": "LINK1-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link1.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "205cc4d7d8e8d14b49184a2cc99ff4ff0cdd37473914539ee7adc34975cec933"
+          }
+        ]
+      },
+      {
+        "name": "link2",
+        "sourcePart": "LINK2-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link2.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "1c8ee28863774220a03124f7f316c3b8499ac5e3db1761a86c9bce5d53eb5177"
+          }
+        ]
+      },
+      {
+        "name": "link3",
+        "sourcePart": "LINK3-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link3.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "8bd08f08243a136a3d2f333be3403749e99e1810ac3c265af683ae7e34aba702"
+          }
+        ]
+      },
+      {
+        "name": "link4",
+        "sourcePart": "LINK4-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link4.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "5b104f3550d56c67aa1a753133a4beda37eb5e91f797f4e147bbc9c6447f5534"
+          }
+        ]
+      },
+      {
+        "name": "link5",
+        "sourcePart": "LINK5-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link5.stl",
+            "color": [
+              0.30498698353767395,
+              0.30498698353767395,
+              0.30498698353767395
+            ],
+            "sha256": "239523422713e9a5b3937f2e776234f49d2b35749499efea5c3599e209460147"
+          }
+        ]
+      },
+      {
+        "name": "link6",
+        "sourcePart": "LINK6-NOVA5",
+        "visuals": [
+          {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "url": "./models/nova5-simbox/link6.stl",
+            "color": [
+              0.88,
+              0.85,
+              0.78,
+              1
+            ],
+            "sha256": "cb83cae46d9a011143eaf69d1f486c2a05978c744dbf024b291366a521f21d38"
+          }
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "J1",
+        "type": "revolute",
+        "parent": "base",
+        "child": "link1",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J2",
+        "type": "revolute",
+        "parent": "link1",
+        "child": "link2",
+        "xyz": [
+          0,
+          0,
+          0.24
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -180,
+          180
+        ]
+      },
+      {
+        "name": "J3",
+        "type": "revolute",
+        "parent": "link2",
+        "child": "link3",
+        "xyz": [
+          0,
+          0,
+          0.4
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -160,
+          160
+        ]
+      },
+      {
+        "name": "J4",
+        "type": "revolute",
+        "parent": "link3",
+        "child": "link4",
+        "xyz": [
+          0,
+          -0.135,
+          0.32999999999999996
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J5",
+        "type": "revolute",
+        "parent": "link4",
+        "child": "link5",
+        "xyz": [
+          0,
+          0,
+          0.11999999999999988
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      },
+      {
+        "name": "J6",
+        "type": "revolute",
+        "parent": "link5",
+        "child": "link6",
+        "xyz": [
+          0,
+          -0.088,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits": [
+          -360,
+          360
+        ]
+      }
+    ],
+    "tool": {
+      "link": "link6",
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "rpy": [
+        -1.5707963267948966,
+        0,
+        3.141592653589793
+      ]
+    },
+    "sourceUrl": "https://dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com/pro/20260627/NOVA_5.stp",
+    "sourceNote": "官方新款 STEP；V2.2 硬件手册尺寸、零位与限位；关节正方向待实机复核",
+    "calibrated": false,
+    "registration": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "nominal": {
+      "d1": 0.24,
+      "a2": 0.4,
+      "a3": 0.33,
+      "d4": 0.135,
+      "d5": 0.12,
+      "d6": 0.088
+    }
+  }
+}

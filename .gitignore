@@ -1,0 +1,16 @@
+node_modules/
+dist/
+release/
+test-results/
+*.log
+research/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+.sync/

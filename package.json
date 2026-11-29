@@ -1,0 +1,58 @@
+{
+  "name": "robot-platform",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-brand robot offline programming desktop prototype",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "npm run build && electron .",
+    "desktop": "electron .",
+    "test": "node --test tests/*.test.js",
+    "test:ui": "node tests/ui.mjs",
+    "package": "npm run build && electron-builder --win portable --x64"
+  },
+  "dependencies": {
+    "blockly": "^12.3.1",
+    "ml-matrix": "^6.15.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.12",
+    "occt-import-js": "^0.0.23",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.56.1",
+    "vite": "^6.3.5"
+  },
+  "build": {
+    "appId": "local.robotplatform.studio",
+    "productName": "Robot Studio",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "Robot-Studio-${version}-Windows.exe"
+    }
+  },
+  "overrides": {
+    "app-builder-lib": {
+      "minimatch": "11.0.1"
+    },
+    "@electron/universal": {
+      "minimatch": "11.0.1"
+    }
+  }
+}
