@@ -6,6 +6,7 @@ export function useModel(id){activeModel=getModel(id);return activeModel;}
 export function currentModel(){return activeModel;}
 export function transform(xyz=[0,0,0],rpy=[0,0,0]) {return new Matrix4().makeTranslation(...xyz).multiply(new Matrix4().makeRotationFromEuler(new Euler(...rpy,'ZYX')));}
 export function forward(q,model=activeModel) {
+  if(model.live)throw new Error('该设备使用实机反馈，不支持六轴离线运动学');
   const joints=[],vertices=[new Vector3()],linkMatrices={[model.root]:new Matrix4()};let i=0;
   for(const j of model.joints){
     const m=linkMatrices[j.parent].clone().multiply(transform(j.xyz,j.rpy));
@@ -63,11 +64,10 @@ export function jogCartesian(q, axis, amount,model=activeModel) {
   else f.quaternion.premultiply(new Quaternion().setFromAxisAngle(new Vector3(...[[1,0,0],[0,1,0],[0,0,1]][axis-3]),amount*RAD));
   return inverse(f.position,f.quaternion,q,160,model);
 }
-export function validJoints(q,model=activeModel) { return Array.isArray(q)&&q.length===6&&q.every((v,i)=>Number.isFinite(v)&&v>=model.joints[i].limits[0]&&v<=model.joints[i].limits[1]); }
+export function validJoints(q,model=activeModel) { if(model.live)return Array.isArray(q)&&q.length===4&&q.every(Number.isFinite); return Array.isArray(q)&&q.length===6&&q.every((v,i)=>Number.isFinite(v)&&v>=model.joints[i].limits[0]&&v<=model.joints[i].limits[1]); }
 export function planMotion(start,end,kind='movej',speed=30,model=activeModel) {
-  if(!validJoints(start,model)||!validJoints(end,model))throw new Error('关节超出当前型号限位');
-  if(!Number.isFinite(speed)||speed<=0||speed>100)throw new Error('速度倍率无效');
-  if(!['movej','movel'].includes(kind))throw new Error('不支持的运动类型');
+  const preflight=preflightMotion(start,end,kind,speed,model);
+  if(!preflight.ok)throw new Error(preflight.errors[0].message);
   const a=forward(start,model), b=forward(end,model);
   const duration=Math.max(.25,Math.max(...end.map((v,i)=>Math.abs(v-start[i])))/(60*speed/100),kind==='movel'?a.position.distanceTo(b.position)/(.25*speed/100):0);
   const frames=Math.ceil(duration*60), path=[]; let seed=[...start];
@@ -81,4 +81,18 @@ export function planMotion(start,end,kind='movej',speed=30,model=activeModel) {
     path.push([...seed]);
   }
   return { path, duration };
+}
+
+export function preflightMotion(start,end,kind='movej',speed=30,model=activeModel) {
+  const errors=[];
+  if(!validJoints(start,model))errors.push({code:'INVALID_START',message:'起始关节位置无效或超出当前型号限位'});
+  if(!validJoints(end,model))errors.push({code:'INVALID_TARGET',message:'目标关节位置无效或超出当前型号限位'});
+  if(!Number.isFinite(speed)||speed<=0||speed>100)errors.push({code:'INVALID_SPEED',message:'速度倍率必须在 0–100% 之间'});
+  if(!['movej','movel'].includes(kind))errors.push({code:'INVALID_MOTION',message:'不支持的运动类型'});
+  if(errors.length)return {ok:false,errors};
+  if(kind==='movel') {
+    const a=forward(start,model),b=forward(end,model);
+    if(a.position.distanceTo(b.position)>20)errors.push({code:'PATH_TOO_LONG',message:'直线路径超过 20 米，请拆分运动段'});
+  }
+  return {ok:errors.length===0,errors};
 }

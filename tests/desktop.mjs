@@ -30,7 +30,7 @@ try {
   assert.ok(requests.every(url=>url.startsWith('file:')||url.startsWith('data:')));
   page.on('dialog',d=>d.accept());
   for(const id of ['dobot:NOVA2','dobot:NOVA5']){
-    await page.locator(`[data-model="${id}"]`).click();
+    await page.locator('#robot-brand').selectOption(id.split(':')[0]);await page.locator('#robot-model').selectOption(id);
     await page.waitForFunction(id=>document.querySelector('#scene').dataset.modelId===id&&document.querySelector('#scene').dataset.modelState==='ready',id);
     assert.equal(await page.locator('#scene').getAttribute('data-mesh-count'),'7');
   }
@@ -43,6 +43,14 @@ try {
   await page.locator('#v-start-camera').click();await page.waitForFunction(()=>!document.querySelector('#v-capture-image').disabled);
   await page.locator('#v-capture-image').click();assert.match(await page.locator('#v-image-note').textContent(),/实拍/);
   await page.locator('#vision-back').click();assert.ok(await page.locator('#v-video').evaluate(e=>e.srcObject===null));
+  await page.locator('#robot-brand').selectOption('huiling');await page.locator('#robot-model').selectOption('huiling:ZARM1832');
+  await page.waitForFunction(()=>document.querySelector('#scene').dataset.modelId==='huiling:ZARM1832'&&document.querySelector('#scene').dataset.modelState==='ready');
+  assert.equal(await page.locator('#scene').getAttribute('data-mesh-count'),'33');
+  assert.equal(await page.evaluate(()=>typeof window.desktop.huilingCommand),'function');
+  const invalid=await page.evaluate(async()=>{try{await window.desktop.huilingConnect({card:1});return '';}catch(e){return e.message;}});assert.match(invalid,/110/);
+  const missing=await page.evaluate(async()=>{try{await window.desktop.huilingConnect({card:110,sdk:'Z:\\missing',python:'Z:\\missing.exe'});return '';}catch(e){return e.message;}});assert.match(missing,/路径不存在/);
+  assert.equal((await page.evaluate(()=>window.desktop.huilingState())).connected,false);
+  await page.evaluate(()=>window.desktop.huilingDisconnect());
   assert.deepEqual(errors,[]);
   console.log('DESKTOP PASS: local production assets, native file bridge, isolated renderer, offline load.');
 }finally{await app.close();await rm(userData,{recursive:true,force:true,maxRetries:3});}

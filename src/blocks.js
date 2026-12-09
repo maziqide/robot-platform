@@ -45,7 +45,7 @@ export function validateBlocks(w,points) {
   return tops[0];
 }
 export function compile(w,points,sim) {
-  const first=validateBlocks(w,points), pointMap=new Map(points.map(p=>[p.id,[...p.q]]));
+  const first=validateBlocks(w,points), pointMap=new Map(points.map(p=>[p.id,[...p.q]])), poseMap=new Map(points.map(p=>[p.id,p.pose]));
   function bool(b){
     if(!b)throw new Error('缺少逻辑条件');
     if(b.type==='logic_boolean')return b.getFieldValue('BOOL')==='TRUE';
@@ -57,7 +57,7 @@ export function compile(w,points,sim) {
   function* chain(firstBlock) {
     for(let b=firstBlock;b;b=b.getNextBlock()) {
       const blockId=b.id;
-      if(b.type==='robot_movej'||b.type==='robot_movel')yield{kind:b.type==='robot_movej'?'movej':'movel',q:pointMap.get(b.getFieldValue('POINT')),blockId};
+      if(b.type==='robot_movej'||b.type==='robot_movel')yield{kind:b.type==='robot_movej'?'movej':'movel',q:pointMap.get(b.getFieldValue('POINT')),pose:poseMap.get(b.getFieldValue('POINT')),blockId};
       else if(b.type==='robot_wait')yield{kind:'wait',seconds:Number(b.getFieldValue('SECONDS')),blockId};
       else if(b.type==='robot_setdo')yield{kind:'setdo',channel:Number(b.getFieldValue('CHANNEL')),value:b.getFieldValue('VALUE')==='1',blockId};
       else if(b.type==='robot_repeat')for(let i=0;i<Number(b.getFieldValue('COUNT'));i++){yield{kind:'trace',blockId};yield*chain(b.getInputTargetBlock('DO'));}

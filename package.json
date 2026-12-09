@@ -6,6 +6,7 @@
   "description": "Multi-brand robot offline programming desktop prototype",
   "main": "electron/main.cjs",
   "scripts": {
+    "postinstall": "node node_modules/electron/install.js",
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "start": "npm run build && electron .",
@@ -37,7 +38,8 @@
     "files": [
       "dist/**/*",
       "electron/**/*",
-      "package.json"
+      "package.json",
+      "!electron/**/__pycache__/**"
     ],
     "win": {
       "target": "portable",
@@ -45,7 +47,10 @@
     },
     "portable": {
       "artifactName": "Robot-Studio-${version}-Windows.exe"
-    }
+    },
+    "asarUnpack": [
+      "electron/huiling-control.py"
+    ]
   },
   "overrides": {
     "app-builder-lib": {

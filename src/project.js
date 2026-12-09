@@ -9,9 +9,11 @@ export function validateProject(raw) {
   if(raw.geometry!==model.revision)throw new Error('项目模型版本与当前模型不一致，禁止套用点位');
   if(typeof raw.name!=='string'||raw.name.trim().length<1||raw.name.length>80)throw new Error('项目名称应为 1–80 字');
   if(!Array.isArray(raw.points)||raw.points.length>500)throw new Error('点位数量不可超过 500');
+  if(model.live&&raw.deviceCard!==110)throw Error('慧灵点位须绑定控制卡 110');
   const ids=new Set();
   for(const p of raw.points) {
     if(!p||typeof p.id!=='string'||!/^[\w-]{1,80}$/.test(p.id)||ids.has(p.id)||typeof p.name!=='string'||p.name.length>60||!p.name.trim()||!validJoints(p.q,model))throw new Error('点位数据无效或超出关节限位');
+    if(model.live&&(!Array.isArray(p.pose)||p.pose.length!==4||!p.pose.every(Number.isFinite)))throw Error('实机点位缺少 XYZR');
     ids.add(p.id);
   }
   if(!raw.workspace||typeof raw.workspace!=='object'||Array.isArray(raw.workspace))throw new Error('缺少积木程序');
@@ -33,6 +35,6 @@ export function validateProject(raw) {
     if(block.next?.block)checkBlock(block.next.block,depth+1);
   }
   if(raw.workspace.blocks){if(!Array.isArray(raw.workspace.blocks.blocks))throw new Error('积木数据格式无效');raw.workspace.blocks.blocks.forEach(b=>checkBlock(b));}
-  return {schemaVersion:2,geometry:model.revision,modelId:raw.modelId,name:raw.name.trim(),points:raw.points.map(p=>({id:p.id,name:p.name,q:[...p.q]})),workspace:structuredClone(raw.workspace)};
+  return {...(model.live?{deviceCard:raw.deviceCard}:{}),schemaVersion:2,geometry:model.revision,modelId:raw.modelId,name:raw.name.trim(),points:raw.points.map(p=>({id:p.id,name:p.name,q:[...p.q],...(model.live?{pose:[...p.pose]}:{})})),workspace:structuredClone(raw.workspace)};
 }
 export function parseProject(text) { if(text.length>2000000)throw new Error('项目文件超过 2 MB');return validateProject(JSON.parse(text)); }

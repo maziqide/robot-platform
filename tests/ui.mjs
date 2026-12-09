@@ -12,9 +12,10 @@ try {
   await page.waitForSelector('.blocklySvg');
   await page.waitForFunction(()=>document.querySelector('#point-count').textContent==='2');
   await page.waitForFunction(()=>document.querySelector('#scene').dataset.modelState==='ready');
-  assert.equal(await page.locator('[data-model]').count(),17);
+  assert.equal(await page.locator('#robot-brand option').count(),5);
+  assert.equal(await page.locator('[data-model]').count(),6);
   assert.equal(await page.locator('#scene canvas').count(),1);
-  assert.equal(await page.locator('[data-model]:not(:disabled)').count(),8);
+  assert.equal(await page.locator('[data-model]:not(:disabled)').count(),6);
   assert.equal(await page.locator('#scene').getAttribute('data-mesh-count'),'7');
   await page.waitForTimeout(700);
   await page.screenshot({path:'test-results/workbench.png',fullPage:true});
@@ -39,7 +40,7 @@ try {
   await page.locator('#run').click();
   await page.waitForFunction(()=>document.querySelector('#run-state').textContent==='就绪',{},{timeout:20000});
   assert.ok(await page.locator('[data-type="DO"][data-channel="0"]').evaluate(e=>e.classList.contains('on')));
-  await page.locator('[data-model="dobot:NOVA2"]').click();
+  await page.locator('#robot-brand').selectOption('dobot');await page.locator('#robot-model').selectOption('dobot:NOVA2');
   await page.waitForFunction(()=>document.querySelector('#scene').dataset.modelState==='ready');
   await page.waitForTimeout(600);await page.reload();await page.waitForSelector('.blocklySvg');
   await page.waitForFunction(()=>document.querySelector('#scene').dataset.modelState==='ready');
@@ -61,7 +62,7 @@ try {
   const {pose}=await import('../src/kinematics.js');
   await page.waitForFunction(expected=>Math.abs(Number(document.querySelector('#pose-1').textContent)-expected)<.3,pose(HOME)[1]+20);
   for(const id of ['fairino:FR3','fairino:FR5','fairino:FR10','fairino:FR16','fairino:FR20','fairino:FR30','dobot:NOVA2','dobot:NOVA5']){
-    await page.locator(`[data-model="${id}"]`).click();
+    await page.locator('#robot-brand').selectOption(id.split(':')[0]);await page.locator('#robot-model').selectOption(id);
     await page.waitForFunction(id=>document.querySelector('#scene').dataset.modelId===id&&document.querySelector('#scene').dataset.modelState==='ready',id);
     assert.equal(await page.locator('#scene').getAttribute('data-mesh-count'),'7');
     assert.equal(await page.locator('#point-count').textContent(),'0');
@@ -83,7 +84,7 @@ try {
       await page.screenshot({path:`test-results/${id.replace(':','-')}-zero.png`,fullPage:true});
     }
   }
-  assert.ok(await page.locator('[data-model="igus:REBEL"]').isDisabled());
+  await page.locator('#robot-brand').selectOption('igus');assert.ok(await page.locator('[data-model="igus:REBEL"]').isDisabled());
   await writeFile('test-results/legacy.json',JSON.stringify({...exported,schemaVersion:1,geometry:'generic-demo-v1'}));
   await page.locator('#file-input').setInputFiles('test-results/legacy.json');
   await page.waitForFunction(()=>document.querySelector('#toast').textContent.includes('通用演示'));

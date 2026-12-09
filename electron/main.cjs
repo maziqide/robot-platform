@@ -2,6 +2,7 @@ const { app, BrowserWindow, ipcMain, dialog } = require('electron');
 const path = require('node:path');
 const fs = require('node:fs/promises');
 let window;
+require('./huiling.cjs').registerHuiling(ipcMain,()=>window,app);
 app.whenReady().then(() => {
   window = new BrowserWindow({ show: process.env.ROBOT_STUDIO_TEST !== '1', width: 1560, height: 1000, minWidth: 1100, minHeight: 760, backgroundColor: '#10151d', title: 'Robot Studio', autoHideMenuBar: true,
     webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true } });

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "assemblySha256": "1a0ec850361bdd6e498350fc9261afd190895d4e75ab63353682ffb17aec0370",
+  "normalization": [
+    -1,
+    1.2246467991473532e-16,
+    0,
+    0,
+    -1.202020497099304e-16,
+    -0.9815242222787807,
+    -0.1913379237893908,
+    0,
+    -2.3432137592417763e-17,
+    -0.1913379237893908,
+    0.9815242222787807,
+    0,
+    -0.1337527448111293,
+    -0.005192358831206185,
+    0.19829447684361626,
+    1
+  ],
+  "sourceTiltDeg": -11.030874200429905,
+  "sourcePivots": {
+    "shoulder": [
+      0,
+      0,
+      0.31100000000052763
+    ],
+    "elbow": [
+      0.15554610667039592,
+      -0.03748878098655002,
+      0.2740000000009203
+    ],
+    "wrist": [
+      0.3130364874006007,
+      -0.0657160723448711,
+      0.2625000000010418
+    ]
+  },
+  "flangeBottom": 0.2600000000009171,
+  "lengths": [
+    0.16000000000054906,
+    0.15999999999991377
+  ],
+  "sourceAngles": [
+    -0.23650348360723902,
+    -0.177348789935255
+  ],
+  "groups": {
+    "base": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "carriage": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "forearm": [
+      18,
+      19,
+      20,
+      21,
+      24,
+      25
+    ],
+    "wrist": [
+      22,
+      23
+    ]
+  },
+  "notes": "Groups recovered from original STEP assembly tree. Vertical axes and 160 mm links registered from CAD geometry. Z absolute height needs a measured flange-height reference. R mesh zero direction is nominal; the feedback axes marker is authoritative."
+}
